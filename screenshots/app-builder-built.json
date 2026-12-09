@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Yestaris — Notaris, op jouw manier",
+      "hasCanvas": false,
+      "bodyTextLen": 1560,
+      "bodyTextHash": "b75ad2013d0eb1bf89afd2b576faf6802a8dcdc602b44f7a7811ecf4d34d5ccd",
+      "bodyTextPrefix": "Naar inhoud YESTARIS Diensten Intake Huisstijl Afspraak NOTARISK",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Yestaris — Notaris, op jouw manier",
+      "hasCanvas": false,
+      "bodyTextLen": 1511,
+      "bodyTextHash": "892892560ca58a6faa1b643711e1b7ec3184ceff771d83b8e1b58c46f18ff6ac",
+      "bodyTextPrefix": "Naar inhoud YESTARIS NOTARISKANTOOR Op kantoor. Online. Bij jou.",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
