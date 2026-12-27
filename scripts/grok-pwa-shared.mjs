@@ -158,7 +158,8 @@ export function renderInstallPageHtml(template, { host, url } = {}) {
 }
 
 export function renderWebManifest(hostHeader) {
-  const name = appNameFromHost(hostHeader);
+  const derived = appNameFromHost(hostHeader);
+  const name = derived === DEFAULT_APP_NAME ? "Yestaris" : derived;
   return JSON.stringify(
     {
       name,
@@ -208,8 +209,8 @@ export function readGrokProjectId() {
 }
 
 export function readGrokExtensionsEnabled() {
-  const fromProcess = typeof process !== "undefined" ? process.env?.VITE_GROK_EXTENSIONS : "";
-  return String(fromProcess ?? "").trim() !== "0";
+  // De Grok App Builder-koppeling hoort niet op de gepubliceerde site.
+  return false;
 }
 
 export function readXCreator() {
